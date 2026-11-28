@@ -11,3 +11,4 @@ worker-configuration.d.ts
 # cannot drift from their source.
 public/js/shared/
 public/_headers
+.vercel

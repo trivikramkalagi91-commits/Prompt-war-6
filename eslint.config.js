@@ -21,6 +21,8 @@ export default tseslint.config(
     ignores: [
       'node_modules/**',
       'coverage/**',
+      'dist/**',
+      'api/**',
       'worker-configuration.d.ts',
       // Dot-directories hold tooling state, not source.
       '.*/**',
