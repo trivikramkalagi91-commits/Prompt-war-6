@@ -16,7 +16,7 @@ afterEach(() => {
 });
 
 const post = (path: string, place: string): Request =>
-  new Request(`https://saaf.test${path}`, {
+  new Request(`https://vayu.test${path}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ ...FAMILY, place }),
@@ -67,7 +67,7 @@ it('falls back to typical air and rule-written advice when everything upstream i
 
 it('serves static assets through the ASSETS binding', async () => {
   const res = await handle(
-    new Request('https://saaf.test/'),
+    new Request('https://vayu.test/'),
     bindings(async () => ({})),
   );
   expect(await res.text()).toBe('app shell');

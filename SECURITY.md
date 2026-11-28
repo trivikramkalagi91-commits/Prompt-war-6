@@ -4,7 +4,7 @@ What the service protects, what it assumes, and where each control lives.
 
 ## Threat model
 
-Saaf Saans has no accounts and no database, and one optional secret. What an
+Vayu Rakshak has no accounts and no database, and one optional secret. What an
 attacker can reach is: the two POST routes, the text they carry to a language
 model, the replies of two upstream APIs, and the page that renders the result.
 The assets worth protecting are a visitor's profile (family make-up, health,

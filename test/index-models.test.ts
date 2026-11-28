@@ -20,7 +20,7 @@ const KEY = 'test-key';
 /** A reply that passes the checks for the plan the Worker builds from the stubbed air. */
 const reply = goodReply(briefFor(FAMILY, { ...briefFor().air, hours: AIR_HOURS }));
 const ask = (place: string): Request =>
-  new Request('https://saaf.test/api/assistant', {
+  new Request('https://vayu.test/api/assistant', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ ...FAMILY, place }),

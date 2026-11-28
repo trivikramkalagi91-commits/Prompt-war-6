@@ -7,16 +7,16 @@ import { LIMITS } from '../src/config/limits';
 import { appWith } from './support/http';
 
 it('reports liveness and the public limits', async () => {
-  const res = await appWith().fetch(new Request('https://saaf.test/api/health'));
-  expect(await res.json()).toEqual({ status: 'ok', service: 'saaf-saans', limits: LIMITS });
+  const res = await appWith().fetch(new Request('https://vayu.test/api/health'));
+  expect(await res.json()).toEqual({ status: 'ok', service: 'vayu-rakshak', limits: LIMITS });
 });
 
 it('answers 404 as JSON for unknown API paths and methods', async () => {
-  expect((await appWith().fetch(new Request('https://saaf.test/api/nope'))).status).toBe(404);
-  expect((await appWith().fetch(new Request('https://saaf.test/api/plan'))).status).toBe(404);
+  expect((await appWith().fetch(new Request('https://vayu.test/api/nope'))).status).toBe(404);
+  expect((await appWith().fetch(new Request('https://vayu.test/api/plan'))).status).toBe(404);
 });
 
 it('serves the static app for any other path', async () => {
-  const res = await appWith().fetch(new Request('https://saaf.test/'));
+  const res = await appWith().fetch(new Request('https://vayu.test/'));
   expect(await res.text()).toBe('<!doctype html>');
 });

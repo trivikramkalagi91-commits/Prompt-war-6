@@ -12,7 +12,7 @@ it('refuses a body that is not declared as JSON (the CSRF control)', async () =>
     const res = await appWith().fetch(post('/api/plan', FAMILY, { 'content-type': type }));
     expect(res.status).toBe(415);
   }
-  const bare = new Request('https://saaf.test/api/plan', { method: 'POST' });
+  const bare = new Request('https://vayu.test/api/plan', { method: 'POST' });
   expect((await appWith().fetch(bare)).status).toBe(415);
 });
 
@@ -32,13 +32,13 @@ it('refuses a foreign or opaque Origin, and admits its own origin or none at all
   expect(foreign.status).toBe(403);
   expect((await foreign.json<Refusal>()).code).toBe('cross_origin');
   expect((await from({ origin: 'null' })).status).toBe(403);
-  expect((await from({ origin: 'http://saaf.test' })).status).toBe(403);
-  expect((await from({ origin: 'https://saaf.test' })).status).toBe(200);
+  expect((await from({ origin: 'http://vayu.test' })).status).toBe(403);
+  expect((await from({ origin: 'https://vayu.test' })).status).toBe(200);
   expect((await from({})).status).toBe(200);
 });
 
 it('admits the request the page itself sends: its own Origin and Sec-Fetch-Site same-origin', async () => {
-  const own = { origin: 'https://saaf.test', 'sec-fetch-site': 'same-origin' };
+  const own = { origin: 'https://vayu.test', 'sec-fetch-site': 'same-origin' };
   expect((await appWith().fetch(post('/api/plan', FAMILY, own))).status).toBe(200);
   const mixed = { origin: 'https://evil.example', 'sec-fetch-site': 'same-origin' };
   expect((await appWith().fetch(post('/api/plan', FAMILY, mixed))).status).toBe(403);

@@ -32,7 +32,7 @@ it('answers 400 for a body that is not JSON', async () => {
 
 /** A JSON POST whose body is a stream, so it carries no declared length. */
 const streamed = (body: ReadableStream<Uint8Array>): Request =>
-  new Request('https://saaf.test/api/plan', {
+  new Request('https://vayu.test/api/plan', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
     body,
@@ -78,7 +78,7 @@ it('keeps a character whole when it arrives split across two chunks', async () =
 });
 
 it('answers 400 for a JSON request with no body at all', async () => {
-  const empty = new Request('https://saaf.test/api/plan', {
+  const empty = new Request('https://vayu.test/api/plan', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
   });

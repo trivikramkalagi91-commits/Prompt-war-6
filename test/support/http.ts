@@ -22,7 +22,7 @@ export function appWith(overrides: Partial<AppDeps> = {}): ReturnType<typeof cre
 
 /** A JSON POST as the page would send it. */
 export function post(path: string, body: unknown, headers: Record<string, string> = {}): Request {
-  return new Request(`https://saaf.test${path}`, {
+  return new Request(`https://vayu.test${path}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'cf-connecting-ip': '203.0.113.9', ...headers },
     body: typeof body === 'string' ? body : JSON.stringify(body),

@@ -1,11 +1,18 @@
-# Saaf Saans
+# Vayu Rakshak
 
-**Saaf Saans** ("clean breath") is a GenAI-powered assistant that helps families
-and communities live through severe winter smog. You tell it where you live and
-how you live; it reads the live air for your city, builds a plan of low-emission
-daily routines, indoor air quality hacks and sustainable alternatives, and shows
-the direct impact of every choice, worked out by fixed formulas from cited
-factors. Generative AI explains the plan; the figures come from the engine.
+**Vayu Rakshak** ("air guardian") is a GenAI-powered assistant that helps
+families and communities live through severe winter smog. You tell it where you
+live and how you live; it reads the live air for your city, builds a plan of
+low-emission daily routines, indoor air quality hacks and sustainable
+alternatives, and shows the direct impact of every choice, worked out by fixed
+formulas from cited factors. Generative AI explains the plan; the figures come
+from the engine.
+
+## Video Walkthrough
+
+A 2.5-minute full website walkthrough with voice-over explaining the entire
+application, architecture, live air dashboard, and community mode is available
+in the repository at [walkthrough.mp4](walkthrough.mp4).
 
 ## Chosen Vertical
 

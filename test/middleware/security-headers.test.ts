@@ -20,7 +20,7 @@ it('hardens every reply, and never lets an API reply be stored', async () => {
   expect(api.headers.get('x-content-type-options')).toBe('nosniff');
   const refused = await appWith().fetch(post('/api/plan', '{'));
   expect(refused.headers.get('cache-control')).toContain('no-store');
-  const page = await appWith().fetch(new Request('https://saaf.test/'));
+  const page = await appWith().fetch(new Request('https://vayu.test/'));
   expect(page.headers.get('x-frame-options')).toBe('DENY');
   expect(page.headers.get('cache-control')).toBeNull();
 });
